@@ -55,8 +55,9 @@
         };
 
         EscCombo {
-            bindings = <&none>;
+            bindings = <&kp ESCAPE>;
             key-positions = <28 16>;
+            layers = <0>;
         };
     };
 
